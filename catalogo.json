@@ -1,0 +1,51 @@
+{
+	"versao_cliente": "1.0",
+	"link_cliente": "",
+	"noticias": [
+		{
+			"data": "27/12/2026",
+			"titulo": "Moises TV Client no ar!",
+			"texto": "Agora todos os jogos da Moises TV ficam num lugar só. Escolha a versão que quiser, baixe e jogue, tudo por aqui."
+		},
+		{
+			"data": "25/12/2026",
+			"titulo": "DIDIWARRIORS3 versão 0.7",
+			"texto": "Reviver amigos no online, modo espectador, céus novos, som ambiente e muito mais."
+		}
+	],
+	"jogos": [
+		{
+			"id": "didiwarriors3",
+			"nome": "DIDIWARRIORS3",
+			"subtitulo": "Zumbis em Sergipe",
+			"descricao": "O Didi acorda da criogenia e, junto com Mussum, Toguro, Davy Jones e Coxinha, enfrenta hordas de zumbis pelo Mercado Municipal, pela Farolândia e pela Areia Branca. Sobreviva aos rounds, compre armas e perks, abra a Mystery Box, descubra os easter eggs e derrote os Bosses. Jogue sozinho ou online com até 4 amigos.",
+			"capa": "res://arte/jogos/didiwarriors3/capa.png",
+			"banner": "res://arte/jogos/didiwarriors3/banner.png",
+			"imagens": [
+				"res://arte/jogos/didiwarriors3/banner.png",
+				"res://arte/jogos/didiwarriors3/fundo.png",
+				"res://arte/jogos/didiwarriors3/arte.png"
+			],
+			"versoes": [
+				{
+					"versao": "0.7",
+					"titulo": "Versão 0.7",
+					"data": "25/12/2026",
+					"tamanho": "",
+					"exe": "DIDIWARRIORS3.exe",
+					"url": "",
+					"notas": "Reviver amigos no online, modo espectador, céus novos, som ambiente."
+				},
+				{
+					"versao": "0.6",
+					"titulo": "Versão 0.6",
+					"data": "19/12/2026",
+					"tamanho": "",
+					"exe": "DIDIWARRIORS3.exe",
+					"url": "",
+					"notas": "Nuke, Invisibilidade, MAC-10 dupla, Leaderboard e Patch Notes."
+				}
+			]
+		}
+	]
+}
